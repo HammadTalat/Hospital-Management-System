@@ -84,16 +84,6 @@ The system provides three distinct user roles with specific functionalities:
 - ✅ Bill payments management
 - ✅ Submit feedback
 
-### Core Functionalities
-- 📝 **Patient Records Management**: Complete CRUD operations for patient data including personal info, medical history, and contact details
-- 📅 **Appointment Scheduling**: Date/time-based appointment system with doctor-patient mapping
-- 💊 **Prescription Management**: Digital prescription tracking with medicine details
-- 🧪 **Lab Reports**: Generate and view medical test results
-- 💳 **Billing System**: Track and manage patient bills and payment status
-- 📊 **Feedback System**: Collect and review patient feedback for quality improvement
-- 🔐 **Secure Authentication**: Role-based login system with password protection
-- ✔️ **Data Validation**: Input validation for age, gender, mobile numbers, and unique IDs
-
 ---
 
 ## 🚀 How to Run the Project
@@ -120,8 +110,7 @@ Before running this project, ensure you have the following installed:
 #### Step 1: Clone or Download the Project
 ```bash
 # If using Git
-git clone <repository-url>
-
+git clone https://github.com/HammadTalat/Hospital-Management-System.git
 # Or download as ZIP and extract
 ```
 
@@ -171,11 +160,6 @@ receptionist1,recep123
 3. Wait for Visual Studio to load all project files
 
 #### Step 5: Configure Build Settings
-1. In Visual Studio, select **Build Configuration**:
-   - For testing: Select **Debug | x64** (recommended)
-   - For production: Select **Release | x64**
-
-2. Verify Platform Toolset:
    - Right-click project → **Properties**
    - **Configuration Properties** → **General**
    - Platform Toolset: **v143** (Visual Studio 2022)
@@ -201,41 +185,7 @@ cd "x64\Debug\"
 .\Windoform.exe
 ```
 
-### Running the Application
 
-1. **Launch Screen**: Select your role:
-   - **Login By Patient**
-   - **Login By Receptionist**
-   - **Login By Admin**
-
-2. **Login**: Enter credentials based on your role
-
-3. **Dashboard**: Access role-specific features from the home screen
-
-### Common Issues & Troubleshooting
-
-#### Issue 1: "Missing .NET Framework"
-**Solution**: Install .NET Framework 4.7.2 from Microsoft's website
-
-#### Issue 2: "Cannot open .sln file"
-**Solution**: Ensure you have Visual Studio with C++ workload installed
-
-#### Issue 3: "Build Errors - CLR Support"
-**Solution**: 
-- Right-click project → Properties
-- C/C++ → General → Common Language Runtime Support → Set to `/clr`
-
-#### Issue 4: "Text files not found"
-**Solution**: 
-- Manually create the folder structure (Admin/, Patient/, Receptionist/)
-- Create empty `.txt` files as mentioned in Step 3
-
-#### Issue 5: "Access Denied Errors"
-**Solution**: 
-- Run Visual Studio as Administrator
-- Check file permissions for the project directory
-
----
 
 ## 📊 Project Structure
 
@@ -269,33 +219,7 @@ Windoform/
 └── Windoform.vcxproj         # Visual C++ project file
 ```
 
----
 
-## 📸 Sample Output / Screenshots
-
-> **Note**: Add screenshots here to showcase:
-> - Login screen with role selection
-> - Admin dashboard
-> - Receptionist dashboard with appointment scheduling
-> - Patient dashboard
-> - Patient registration form
-> - Appointment management interface
-> - Prescription and billing views
-> - Reports and feedback forms
-
-### Placeholder for Screenshots:
-
-```
-[Main Screen - Role Selection]
-[Admin Dashboard]
-[Patient Registration Form]
-[Appointment Scheduling]
-[View Prescriptions]
-[Bill Payment System]
-[Lab Reports Generator]
-```
-
----
 
 ## 🎓 Academic Information
 
@@ -306,57 +230,5 @@ Windoform/
 
 ---
 
-## 👥 Contributors
-
-Add your team member names and contributions here:
-
-- **[Your Name]** - Project Lead & Backend Development
-- **[Team Member 2]** - UI/UX Design & Frontend
-- **[Team Member 3]** - Testing & Documentation
-
----
-
-## 📝 License
-
-This project was created for educational purposes as part of a university course assignment.
-
----
-
-## 🤝 Contributing
-
-This is an academic project. If you'd like to suggest improvements:
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
-
----
-
-## 📧 Contact
-
-For questions or support regarding this project, please contact:
-- **Email**: [your-email@example.com]
-- **GitHub**: [your-github-username]
-
----
-
-## 🔮 Future Enhancements
-
-Potential improvements for future versions:
-- 🗄️ Migration to proper database (SQL Server/MySQL)
-- 🌐 Web-based interface for remote access
-- 📱 Mobile application support
-- 🔔 Email/SMS notification system
-- 📈 Advanced analytics and reporting dashboards
-- 🔒 Enhanced security with encryption
-- 🏥 Integration with medical devices and lab equipment
-- 📅 Calendar integration for appointment reminders
-- 💾 Cloud backup and synchronization
-
----
-
-**⭐ If you find this project helpful, please give it a star!**
-
----
 
 *Last Updated: November 2025*
