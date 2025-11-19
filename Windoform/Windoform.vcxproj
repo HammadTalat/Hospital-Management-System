@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{A5DEBC65-A145-4A1F-A845-11F4FE19834F}</ProjectGuid>
+    <EnableManagedPackageReferenceSupport>true</EnableManagedPackageReferenceSupport>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <Keyword>ManagedCProj</Keyword>
+    <RootNamespace>Windoform</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+      <SubSystem>Windows</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AddDocRec.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="AdminHome.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="AdvisePrescription1.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Appointment1.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Appointment2.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="AppointmentD.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="AppointmentU.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="AppointmentU1.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="BillPay.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="delete_patient.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="GiveFeedBack.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Header2.h" />
+    <ClInclude Include="pateint_update.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="patient_update_box.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="patient_view.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="updatepres.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="ViewApp.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="ViewApp1.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="ViewFeedback.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="ViewPrescription.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="BillPayments.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="DeleteDocRec.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="DocInfo.h" />
+    <ClInclude Include="DocView.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="GenerateReport.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Header1.h" />
+    <ClInclude Include="labresult.h" />
+    <ClInclude Include="LoginForm.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="LoginFormR.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="LoginFormA.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="MainForm.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="PatientHome.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="ReceptionistHome.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Report.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="SignupForm.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="UpdateBox.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="UpdateDocRec.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="MainForm.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AddDocRec.resx">
+      <DependentUpon>AddDocRec.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminHome.resx">
+      <DependentUpon>AdminHome.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdvisePrescription1.resx">
+      <DependentUpon>AdvisePrescription1.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Appointment1.resx">
+      <DependentUpon>Appointment1.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Appointment2.resx">
+      <DependentUpon>Appointment2.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AppointmentD.resx">
+      <DependentUpon>AppointmentD.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AppointmentU.resx">
+      <DependentUpon>AppointmentU.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AppointmentU1.resx">
+      <DependentUpon>AppointmentU1.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BillPay.resx">
+      <DependentUpon>BillPay.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="delete_patient.resx">
+      <DependentUpon>delete_patient.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiveFeedBack.resx">
+      <DependentUpon>GiveFeedBack.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="pateint_update.resx">
+      <DependentUpon>pateint_update.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="patient_update_box.resx">
+      <DependentUpon>patient_update_box.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="patient_view.resx">
+      <DependentUpon>patient_view.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="updatepres.resx">
+      <DependentUpon>updatepres.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewApp.resx">
+      <DependentUpon>ViewApp.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewApp1.resx">
+      <DependentUpon>ViewApp1.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewFeedback.resx">
+      <DependentUpon>ViewFeedback.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewPrescription.resx">
+      <DependentUpon>ViewPrescription.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BillPayments.resx">
+      <DependentUpon>BillPayments.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DeleteDocRec.resx">
+      <DependentUpon>DeleteDocRec.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DocView.resx">
+      <DependentUpon>DocView.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GenerateReport.resx">
+      <DependentUpon>GenerateReport.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginForm.resx">
+      <DependentUpon>LoginForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginFormR.resx">
+      <DependentUpon>LoginFormR.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginFormA.resx">
+      <DependentUpon>LoginFormA.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PatientHome.resx">
+      <DependentUpon>PatientHome.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReceptionistHome.resx">
+      <DependentUpon>ReceptionistHome.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report.resx">
+      <DependentUpon>Report.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SignupForm.resx">
+      <DependentUpon>SignupForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UpdateBox.resx">
+      <DependentUpon>UpdateBox.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UpdateDocRec.resx">
+      <DependentUpon>UpdateDocRec.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserHome.resx" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

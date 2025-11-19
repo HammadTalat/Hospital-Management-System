@@ -1,0 +1,52 @@
+########## Build Folders ##########
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+Debug/
+Release/
+x64/
+x86/
+[Aa][Rr][Mm]/
+
+########## Visual Studio ##########
+.vs/
+*.user
+*.suo
+*.cache
+*.userprefs
+*.sln.docstates
+
+########## Windows Forms Designer ##########
+*.resources
+*.resx
+*.Designer.cs
+*.g.cs
+*.g.i.cs
+
+########## NuGet ##########
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+
+########## Logs ##########
+*.log
+
+########## Backup / Temp ##########
+*.tmp
+*.obj
+*.exe
+*.dll
+*.pdb
+*.mdb
+*.bak
+
+########## OS Specific ##########
+Thumbs.db
+Desktop.ini
+
+########## Rider / ReSharper ##########
+.idea/
+*.DotSettings.user
+_ReSharper*/
